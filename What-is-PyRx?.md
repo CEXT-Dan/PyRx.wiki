@@ -8,3 +8,15 @@ Anyone who wants to extend the behavior of CAD. Object ARX or .NET users that ne
 ## Who should not use this project?
 
 Admittedly the project still lacks documentation, if you are not familiar with any CAD API, or not willing to search on your own for possible solutions, you may have a hard time getting started. 
+
+## Isn’t Python slow? 
+With respect to interfacing with AutoCAD, its on par with .NET. Some benchmarks I’ve done are even faster than .NET, but on average it’s slightly slower. One test I ran was a transformation on 50,000 points, the results.
+
+```
+-C++            0.085692
+-C#             0.13150
+-py             0.18951950000337092
+-lisp           0.8120 secs
+```
+[tests](https://www.theswamp.org/index.php?topic=58269.0)
+
