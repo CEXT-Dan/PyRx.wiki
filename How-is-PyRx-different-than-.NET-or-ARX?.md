@@ -17,7 +17,7 @@ Example:
 
 ```
 
-## Casting 
+## Type checking and Casting 
 
 `AcRxObject::cast` has different behavior than ARX as it does not check the type, it's merely a conversion tool. if you need type checking, use `ObjectId.isDerivedFrom` or one of these patterns 
 
