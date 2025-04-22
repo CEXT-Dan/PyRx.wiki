@@ -1,0 +1,1 @@
+PyRx is wrappers for Python, wrapping ObjectARX and ActiveX. I like to think of this project as a replacement for Lisp and VBA, while these APIs are still great options, they have very limited options for importing other useful libraries. This is where Python shines as there’s many thousands of useful modules readily available to expand your toolset
