@@ -1,4 +1,4 @@
-PyRx is very similar actually, thought the intent is to be able to write, load and run quick scripts without the need to compile. The syntax is more like ObjectARX, but includes styles from both. PyRx attempts to simplify using database objects with garbage collection.
+PyRx is very similar actually, the intent is to be able to write, load and run quick scripts without the need to compile. The syntax is more like ObjectARX, but includes styles from both. PyRx attempts to simplify using database objects with garbage collection.
 
 While .NET style transactions are possible, the pattern of using a transaction, then upcasting is not necessary as every Database Object accepts an ObjectId in its constructor.  
 
