@@ -1,3 +1,9 @@
+## Where are the Docs? 
+
+Hey look a rabbit --------->>>> 🐰 
+ 
+They are in progress, for now the C++ and .NET documentation for your platform will be super helpful. The ActiveX documentation and VBA  samples are very useful. Its the same API, just a different language 
+
 ## Exception, Not implemented in XRX! 
 
 Not all clones have fully complete APIs as compared with AutoCAD. In the case that a function is missing, you may see the above exception. In this case, please open up an issue. Since this project is opensource, it’s not officially supported, however, their APIs are. We can help you port offending code to a language that is supported to illustrate the issue. We can help file the support request on your behalf, or you may file it. 
