@@ -10,3 +10,8 @@ Please open up an issue with a test case that illustrates the behavior differenc
 ## My program doesn’t work!
 
 Its up to you to find out why. Break your program into smaller chunks, use the debugger, use asserts in your code. If you find a bug, open an issue. its up to you to do the groundwork.
+
+## I need a routine for my work. 
+
+Open a discussion, we may be able you put you in touch with a contract coder 
+
