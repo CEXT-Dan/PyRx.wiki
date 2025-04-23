@@ -6,3 +6,7 @@ Once filed, the issue will be closed, hopefully with a ticket or reference id.  
 ## Function foo behaves different on platform X than Y. 
 
 Please open up an issue with a test case that illustrates the behavior differences.  There’s very little implementation in these wrappers, in most cases, we will need to send a support request, but maybe there’s a workaround. You can help by creating a unit test case so it’s run across all platforms 
+
+## My program doesn’t work!
+
+Its up to you to find out why. Break your program into smaller chunks, use the debugger, use asserts in your code. If you find a bug, open an issue. its up to you to do the groundwork.
