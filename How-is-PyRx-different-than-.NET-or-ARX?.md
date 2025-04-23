@@ -43,4 +43,20 @@ def foo(ids : list[Db.ObjectId]):
         dbo = Db.DbObject(_id, Db.OpenMode.kForWrite)
 ```
 
+The order of garbage collection is something to consider, Its First in, First out.  This can sometimes cause issues, an example would be reading in a side database. You have to take care that the side database is collected after its contents are collected, we can do this by introducing a scope. 
 
+Best practice:
+```py
+# Scope, objects will be closed before read_database 
+def do_something(sideDb: Db.Database):
+    brt = Db.BlockTableRecord(sideDb.modelSpaceId())
+    for _id in brt.objectIds():
+        dbo = Db.DbObject(_id, Db.OpenMode.kForWrite)
+
+# database is deleted last
+def read_database():
+    sideDb = Db.Database(False, True)
+    sideDb.readDwgFile("PATH")
+    sideDb.closeInput(True)
+    do_something(sideDb)
+```
