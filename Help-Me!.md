@@ -19,5 +19,5 @@ Its up to you to find out why. Break your program into smaller chunks, use the d
 
 ## I need a routine for my work. 
 
-Open a discussion, we may be able you put you in touch with a contract coder 
+Open a discussion, we may be able put you in touch with a contract coder 
 
