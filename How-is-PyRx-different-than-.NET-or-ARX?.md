@@ -33,3 +33,14 @@ Example:
             pline = Db.Polyline.cast(curve)
 ```
 
+## Garbage collection
+Like ARX and .NET, database objects have close methods to close objects when your done with them. Like .NET, Python also has garbage collection but the behavior is different in that Python’s functions provide a scope similar to .NET’s using statement.
+
+```py
+# Objects will be closed for you at the end of foo
+def foo(ids : list[Db.ObjectId]):
+    for _id in ids:
+        dbo = Db.DbObject(_id, Db.OpenMode.kForWrite)
+```
+
+
