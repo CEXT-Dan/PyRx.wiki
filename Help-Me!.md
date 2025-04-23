@@ -3,6 +3,6 @@
 Not all clones have fully complete APIs as compared with AutoCAD. In the case that a function is missing, you may see the above exception. In this case, please open up an issue. Since this project is opensource, it’s not officially supported, however, their APIs are. We can help you port offending code to a language that is supported to illustrate the issue. We can help file the support request on your behalf, or you may file it. 
 Once filed, the issue will be closed, hopefully with a ticket or reference id.  It will be up to you to keep track of the issue and report when a fix has been made available 
 
-## Function X behaves different than X. 
+## Function foo behaves different platform X than Y. 
 
 Please open up an issue with a test case that illustrates the behavior differences.  There’s very little implementation in these wrappers, in most cases, we will need to send a support request, but maybe there’s a workaround. You can help by creating a unit test case so it’s run across all platforms 
