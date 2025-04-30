@@ -1,6 +1,7 @@
 ## When loading PyRx (the libraries) into CAD
 
 PyRx does not try to access the internet, or any network
+
 PyRx does not attempt execute any `.EXE` files 
 
 PyRx may attempt to create, or write to, configuration files located in
